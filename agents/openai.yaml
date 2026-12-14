@@ -1,4 +1,4 @@
 interface:
   display_name: "文章重构"
-  short_description: "读完原文，先写清来龙去脉，再用具体细节把故事和道理写得自然、连贯、好读。"
-  default_prompt: "请用 $sky-article-rewriter 读完原文，判断开头需要交代哪些背景。访谈先写清谁在什么场合谈了什么，再讲事情的来龙去脉。按内容安排篇幅和章节，保留原有语气。"
+  short_description: "按题材重写文章，交代必要背景，保留关键细节，用简洁、自然的中文讲清楚。"
+  default_prompt: "请用 $sky-article-rewriter 读完原文，按题材重写，简洁通俗，少用修饰。访谈先交代谁在什么场合谈了什么，再写关键经历和追问。"
