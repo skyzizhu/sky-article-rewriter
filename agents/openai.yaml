@@ -1,4 +1,4 @@
 interface:
-  display_name: "文章精读重构"
-  short_description: "将文章改写为适合公众号、头条号或 X 的精炼正文，突出核心并保留依据与条件。"
-  default_prompt: "请使用 $sky-article-rewriter 将这份内容按目标平台改写，尽早给出核心信息，表达通俗精炼，并保留关键依据与条件；未指定平台时输出一份适合移动阅读的文章。"
+  display_name: "文章重构"
+  short_description: "读完原文，先写清来龙去脉，再用具体细节把故事和道理写得自然、连贯、好读。"
+  default_prompt: "请用 $sky-article-rewriter 读完这篇文章，先交代背景，再沿着事情的变化往下写，保留关键事实和原有语气，按内容安排篇幅和章节。"
